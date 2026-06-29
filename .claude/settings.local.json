@@ -1,0 +1,38 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(wc -l \"/mnt/c/Users/abdul.moiz/Desktop/North Star/northstar/public/css/style.css\")",
+      "Read(//mnt/c/Users/abdul.moiz/Desktop/North Star/northstar/public/css/**)",
+      "Bash(Move-Item -Path \"c:\\\\Users\\\\abdul.moiz\\\\Desktop\\\\North Star\\\\northstar\\\\resources\\\\views\\\\service-client.blade.php\" -Destination \"c:\\\\Users\\\\abdul.moiz\\\\Desktop\\\\North Star\\\\northstar\\\\resources\\\\views\\\\components\\\\service-client.blade.php\")",
+      "PowerShell(Move-Item -Path \"c:\\\\Users\\\\abdul.moiz\\\\Desktop\\\\North Star\\\\northstar\\\\resources\\\\views\\\\service-client.blade.php\" -Destination \"c:\\\\Users\\\\abdul.moiz\\\\Desktop\\\\North Star\\\\northstar\\\\resources\\\\views\\\\components\\\\service-client.blade.php\")",
+      "Bash(Get-ChildItem -Path \"c:\\\\Users\\\\abdul.moiz\\\\Desktop\\\\North Star\\\\northstar\" -Recurse -Directory)",
+      "Bash(Select-Object -First 30)",
+      "Bash(Format-Table FullName)",
+      "PowerShell(Get-ChildItem -Path \"c:\\\\Users\\\\abdul.moiz\\\\Desktop\\\\North Star\\\\northstar\" -Directory | ForEach-Object { $_.Name })",
+      "Bash(Select-String -Path \"c:\\\\Users\\\\abdul.moiz\\\\Desktop\\\\North Star\\\\northstar\\\\public\\\\css\\\\style.css\" -Pattern \"\\\\.bm-|\\\\.stats-|\\\\.stat-\")",
+      "Bash(Select-Object -First 50)",
+      "Bash(Remove-Item \"c:\\\\Users\\\\abdul.moiz\\\\Desktop\\\\North Star\\\\northstar\\\\resources\\\\views\\\\package-.blade.php\")",
+      "Bash(Get-ChildItem -Path \"c:\\\\Users\\\\abdul.moiz\\\\Desktop\\\\North Star\\\\northstar\" -Force)",
+      "Bash(Select-Object Name, Mode)",
+      "Read(//c/Users/abel.moiz/Desktop/North Star/northstar/public/css/**)",
+      "PowerShell(\\(Get-Content \"c:\\\\Users\\\\abdul.moiz\\\\Desktop\\\\North Star\\\\northstar\\\\public\\\\css\\\\style.css\" | Measure-Object -Line\\).Lines)",
+      "Bash(Select-Object Name, PSIsContainer)",
+      "Bash(find \"c:\\\\Users\\\\abdul.moiz\\\\Desktop\\\\North Star\\\\northstar\" -name \"tailwind.config.*\" -o -name \".tailwindrc*\" 2>nul)",
+      "Bash(find \"c:\\\\Users\\\\abdul.moiz\\\\Desktop\\\\North Star\\\\northstar\" -name \"*.css\" -o -name \"*.scss\" 2>nul)",
+      "PowerShell($file = \"c:\\\\Users\\\\abdul.moiz\\\\Desktop\\\\North Star\\\\northstar\\\\public\\\\css\\\\style.css\"; \\(Get-Content $file\\).Count)",
+      "Bash(Get-ChildItem -Path \"c:\\\\Users\\\\abdul.moiz\\\\Desktop\\\\North Star\\\\northstar\\\\resources\\\\views\\\\components\" -Filter \"*.blade.php\")",
+      "Bash(Select-Object FullName)",
+      "Bash(Format-Table -AutoSize)",
+      "Bash(ls -la \"c:\\\\Users\\\\abdul.moiz\\\\Desktop\\\\North Star\\\\northstar\\\\\" | head -20)",
+      "Read(//c/Users/abdul.moiz/Desktop/North Star/**)",
+      "Bash(PowerShell -Command \"Get-ChildItem 'c:\\\\Users\\\\abdul.moiz\\\\Desktop\\\\North Star\\\\northstar\\\\public\\\\images\\\\' -Force | Select-Object Name | head -30\")",
+      "Bash(Get-ChildItem -Path \"c:\\\\Users\\\\abdul.moiz\\\\Desktop\\\\North Star\\\\northstar\" -Recurse -Filter \"images\" -Directory)",
+      "PowerShell(Get-ChildItem \"c:\\\\Users\\\\abdul.moiz\\\\Desktop\\\\North Star\\\\northstar\\\\public\\\\images\" | Where-Object { $_.Name -match \"clutch|agency|top-design|topdesign|goodfirms|webdesign|web-design|trustbade\" } | Select-Object Name)",
+      "Bash(Select-String \"review\")"
+    ],
+    "additionalDirectories": [
+      "c:\\Users\\abdul.moiz\\Desktop\\North Star\\northstar",
+      "c:\\Users\\abdul.moiz\\.claude\\projects\\c--Users-abdul-moiz-Desktop-North-Star-northstar\\memory"
+    ]
+  }
+}

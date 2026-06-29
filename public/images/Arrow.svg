@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 270 160" width="270" height="160" fill="none">
+  <title>Animated curved hand-drawn arrow</title>
+  <style>
+    .arrow {
+      stroke-dasharray: 520;
+      stroke-dashoffset: 520;
+      animation: drawArrow 2s ease-in-out infinite;
+    }
+    @keyframes drawArrow {
+      0% { stroke-dashoffset: 520; opacity: 1; }
+      65% { stroke-dashoffset: 0; opacity: 1; }
+      85% { stroke-dashoffset: 0; opacity: 1; }
+      100% { stroke-dashoffset: 520; opacity: 1; }
+    }
+  </style>
+  <path class="arrow" d="M118 35 C106 53 118 72 136 67 C152 63 150 45 138 54 C126 62 135 87 156 84 C177 82 174 56 158 62 C141 69 154 117 193 125 C219 130 231 103 249 80 M249 80 L239 111 M249 80 L219 90" stroke="#FFFFFF" stroke-width="6.5" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
